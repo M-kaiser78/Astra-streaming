@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'Astra-Streaming-Phone-Build.zip'
+      - 'Astra-Streaming-Phone-Build .zip'
       - '.github/workflows/android.yml'
 
 permissions:
@@ -19,7 +19,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Extract Astra source archive
-        run: unzip -q Astra-Streaming-Phone-Build.zip
+        run: unzip -q "Astra-Streaming-Phone-Build .zip"
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
